@@ -5,8 +5,8 @@ ID_EXIT  = 102<br>
 <br>
 class MyFrame(wx.Frame):<br>
 &emsp;    def __init__(self, parent, ID, title):<br>
-&emsp;        wx.Frame.__init__(self, parent, ID, title,<br>
-&emsp;                         wx.DefaultPosition, wx.Size(200, 150))<br>
+&emsp;  &emsp;      wx.Frame.__init__(self, parent, ID, title,<br>
+&emsp;&emsp;                         wx.DefaultPosition, wx.Size(200, 150))<br>
 &emsp;        self.CreateStatusBar()<br>
 &emsp;        self.SetStatusText("This is the statusbar")<br>
 &emsp;        menu = wx.Menu()<br>
