@@ -1,4 +1,4 @@
-from tkinter import *
-box = Button(text="Ok", command='exit')
-box.pack()
-box.mainloop()
+from tkinter import *<br>
+box = Button(text="Ok", command='exit')<br>
+box.pack()<br>
+box.mainloop()<br>
