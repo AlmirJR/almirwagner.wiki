@@ -18,11 +18,11 @@ class MyFrame(wx.Frame):<br>
 &emsp;        self.SetMenuBar(menuBar)<br>
 <br>
 class MyApp(wx.App):<br>
-    def OnInit(self):<br>
-        frame = MyFrame(None, -1, "Hello from wx.Python")<br>
-        frame.Show(True)<br>
-        self.SetTopWindow(frame)<br>
-        return True<br>
+&emsp;    def OnInit(self):<br>
+&emsp;&emsp;        frame = MyFrame(None, -1, "Hello from wx.Python")<br>
+&emsp;        frame.Show(True)<br>
+&emsp;        self.SetTopWindow(frame)<br>
+&emsp;        return True<br>
 <br>
 app = MyApp(0)<br>
 app.MainLoop()<br>
