@@ -20,7 +20,7 @@ class MyFrame(wx.Frame):<br>
 class MyApp(wx.App):<br>
 &emsp;    def OnInit(self):<br>
 &emsp;&emsp;        frame = MyFrame(None, -1, "Hello from wx.Python")<br>
-&emsp;        frame.Show(True)<br>
+&emsp; &emsp;       frame.Show(True)<br>
 &emsp;        self.SetTopWindow(frame)<br>
 &emsp;        return True<br>
 <br>
